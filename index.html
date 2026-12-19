@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SUDUM KERI SKM — Login</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+</head>
+<body>
+  <main class="shell">
+    <header><div class="mark">SKM</div><div><h1>SUDUM KERI SKM</h1><p>Factory • Store • Accounts</p></div>
+      <button id="langBtn" class="quiet" type="button">العربية</button>
+    </header>
+
+    <section id="authPanel" class="panel">
+      <h2 data-en="Sign in" data-ar="تسجيل الدخول">Sign in</h2>
+      <p class="muted" data-en="Use your registered email and password." data-ar="استخدم البريد الإلكتروني وكلمة المرور المسجلين.">Use your registered email and password.</p>
+      <form id="loginForm">
+        <label for="email" data-en="Email" data-ar="البريد الإلكتروني">Email</label>
+        <input id="email" type="email" autocomplete="username" required placeholder="name@example.com">
+        <label for="password" data-en="Password" data-ar="كلمة المرور">Password</label>
+        <input id="password" type="password" autocomplete="current-password" required minlength="6">
+        <button class="primary" type="submit" data-en="Login" data-ar="دخول">Login</button>
+      </form>
+      <p id="authMessage" role="status" class="message"></p>
+      <p class="hint">New staff accounts must be created by the project administrator in Supabase Authentication.</p>
+    </section>
+
+    <section id="appPanel" class="panel hidden">
+      <div class="welcome"><div><h2 id="welcomeTitle">Welcome</h2><p id="userEmail" class="muted"></p></div>
+        <button id="logoutBtn" class="quiet" type="button">Logout</button></div>
+      <div class="rolebox"><span>ROLE</span><strong id="userRole">—</strong></div>
+      <h3>Quick access</h3>
+      <div class="tiles">
+        <div class="tile"><b>Dashboard</b><small>Overview</small></div>
+        <div class="tile"><b>Store / Items</b><small>Inventory records</small></div>
+        <div class="tile"><b>Purchases</b><small>Supplier purchases</small></div>
+        <div class="tile"><b>Sales</b><small>Sales records</small></div>
+        <div class="tile"><b>Expenses</b><small>Expense records</small></div>
+        <div class="tile"><b>Accounts</b><small>Accounting records</small></div>
+      </div>
+      <p class="hint">This is the login starter. Existing store/accounting pages can be connected to these modules.</p>
+    </section>
+    <footer>Secure sign-in • Supabase Authentication</footer>
+  </main>
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
